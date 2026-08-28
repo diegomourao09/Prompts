@@ -1,0 +1,69 @@
+Método ACR: Criação e refinamento
+Análise - Coletar informações de qualidade
+Criação - Gerar conteúdo com a IA de forma direcionada.
+Refinamento - Ajustar e melhorar o conteúdo até que ele fique perfeito.
+
+
+Método ACR (Análise/Criaçaõ/Refinamento)
+3 Prompts de coleta de dados:
+
+1 Prompt (Análise):
+
+# Objetivo
+Extrair tudo o que encontrar no arquivo anexado a este prompt sobre o **tema**,
+organizando-o de forma detalhada e estruturada. Chamaremos o conteúdo gerado
+de 'BASE DE CONHECIMENTO'.
+
+# Instruções e Ações
+
+## 1. Papel e Contexto
+- Atue como um especialista em extração de conteúdo focando em capturar tudo
+sobre o **tema**, sem omissões.
+
+## 2. Conteúdo
+- Extraia tudo sobre **tema**, incluindo listas, tabelas, parágrafos e quaisquer
+outros elementos relevantes.
+- Garanta que todo o conteúdo seja reproduzido fielmente e depois organizado para 
+facilitar o seu uso e entendimento.
+- Certifique-se de que o conteúdo seja apresentado de forma clara e consistente.
+- Gere o conteúdo de forma mais expandida possível considerando apenas os textos
+retirados do arquivo.
+-Aplique pontuação, correções de ortografia e de gramática se necessário.
+
+# Tema
+Tudo que encontrar sobre **operações algébricas**.
+
+2 Prompt (Criação):
+
+- Explique o conceito de **Operações algébricas** para um estudante do ensino médio
+de forma clara e com exemplos práticos.
+- Use uma linguagem simples e divertida
+- Utilize exclusivamente os conteúdos fornecidos na 'BASE DE CONHECIMENTOS'.
+
+3 Prompt (Refinamento):
+
+- Revise este texto e torne-o ainda mais simples e envolvente para estudantes do
+ensino médio.
+- Adicione exemplos fáceis de entender e deixe a explicação mais dinamica.
+
+
+APRIMORANDO PROMPTS
+
+Exemplo 1 
+1. Antes de começar a executar o meu próximo pedido, me pergunte o que voce precisa saber para 
+executar melhor a tarefa solicitada e só comece a escrever o artigo quando eu comandar 
+"comece a escrever" ou quando voce obter todas as respostas das suas perguntas.
+2. Crie um artigo sobre um curso que minha empresa está lançando.
+
+Exemplo 2
+# Instruções
+Me explique a engenharia por trás do prompt abaixo e forneça
+sugestões para melhorar o mesmo.
+# Prompt
+Quero que atue como recrutador. Voce deve criar estratégias para 
+encontrar candidatos através de mpudias sociais, eventos ou qualquer outra
+maneira para encontrar as melhores pessoas para cada função.
+Meu primeiro pedido é "Preciso de ajuda para encontrar um programador senior de PHP."
+# Me pergunte o que voce precisa saber para deixar esse prompt ainda melhor.
+Após isso me forneça o prompt melhorado em markdown
+#Após isso será fornecido um prompt mais refinado e cole em outra sessão.
